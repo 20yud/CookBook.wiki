@@ -15,4 +15,4 @@ STT | Họ tên | MSSV | Email | Github
 # Giảng viên
    Thầy: Phạm Nguyễn Trường An
 
-   Email: [truonganpn@uit.edu.vn](mailto: truonganpn@uit.edu.vn)
+   Email: truonganpn@uit.edu.vn
